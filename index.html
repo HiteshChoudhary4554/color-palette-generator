@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <div class="heading">
+          <h2>Color Palette Generator</h2>
+        </div>
+        <div class="input-box">
+          <select id="format">
+            <option value="hex">HEX</option>
+            <option value="rgb">RGB</option>
+          </select>
+          <select id="tone">
+            <option value="all">All Colors</option>
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+          </select>
+          <button type="button" id="generateBtn">Generate</button>
+        </div>
+        <div id="palette"></div>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
